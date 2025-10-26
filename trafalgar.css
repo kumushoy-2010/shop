@@ -1,0 +1,12 @@
+.tepasi{
+    display: flex;
+    justify-content: space-between;
+    border: 1px solid;
+}
+
+.loorem{
+    background-color: blue;
+    border-radius: 5px;
+    color: white;
+    
+}
